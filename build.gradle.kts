@@ -16,7 +16,7 @@ repositories {
 }
 
 val assertjVersion = "4.0.0-M1"
-val awaitilityVersion = "4.3.0"
+val awaitilityVersion = "4.4.0"
 val commonsIoVersion = "2.22.0"
 val commonsLang3Version = "3.21.0"
 val jacksonVersion = "2.23.0"
